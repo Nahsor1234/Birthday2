@@ -345,7 +345,15 @@ align-items:center;justify-content:center}
   });
 
   next.addEventListener('click', () => show(current + 1));
-  previous.addEventListener('click', () => show(current - 1));
+  previous.addEventListener('click', () => {
+    if (current === 1) {
+      cover.classList.remove('opening');
+      openButton.disabled = false;
+      show(0);
+    } else {
+      show(current - 1);
+    }
+  });
   replay.addEventListener('click', () => {
     window.clearTimeout(transitionTimer);
     cover.classList.remove('opening');
