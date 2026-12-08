@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="hi-Latn">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#101a2a">
-<meta name="description" content="A birthday film made for Janvi.">
-<title>For Janvi — A Birthday Film</title>
+<meta name="description" content="Janvi ke liye ek chhota sa birthday surprise.">
+<title>Janvi Ke Liye — Birthday Surprise</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
   --ink:#101a2a;--deep:#172638;--plum:#26394a;--wine:#354b58;
   --rust:#657b83;--clay:#82959b;--peach:#b9b7d0;--gold:#c7d4c7;
   --paper:#eef0e9;--muted:#b6c1c5;--sans:"Manrope",Arial,sans-serif;
-  --serif:"Cormorant Garamond",Georgia,serif;
+  --serif:var(--sans);
 }
 *{box-sizing:border-box}
 html,body{margin:0;width:100%;height:100%;overflow:hidden}
@@ -25,7 +25,7 @@ button:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
 .screen.active{display:flex;animation:screen-in .85s cubic-bezier(.2,.7,.2,1) both}
 @keyframes screen-in{from{opacity:0;filter:blur(8px)}to{opacity:1;filter:blur(0)}}
 .eyebrow{font:700 9px/1.4 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
-.serif{font-family:var(--serif);font-weight:500;letter-spacing:-.035em}
+.serif{font-family:var(--sans);font-weight:700;letter-spacing:-.035em}
 
 /* A layered mountain valley: drawn depth instead of abstract gradient blobs */
 .scenery{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
@@ -63,7 +63,7 @@ align-items:center;justify-content:center}
 .cover-mark{display:flex;align-items:center;gap:12px;margin-bottom:clamp(30px,5vw,58px);color:rgba(238,240,233,.66);font-size:9px;letter-spacing:.2em;text-transform:uppercase}
 .cover-mark:before{content:"";width:28px;height:1px;background:var(--clay)}
 .cover-title{font:800 clamp(62px,8.1vw,116px)/.88 var(--sans);letter-spacing:-.075em;margin:22px 0 23px;max-width:650px}
-.cover-title span{display:block;color:var(--peach);font-style:normal;margin-left:.55em}
+.cover-title span{display:block;color:var(--peach);font-style:normal;font-weight:800;margin-left:.55em}
 .cover-sub{max-width:320px;color:#b6c1c5;font-size:12px;line-height:1.9;letter-spacing:.015em;margin:0 0 30px}
 .open-button{display:inline-flex;align-items:center;gap:23px;padding:0 0 12px;border:0;border-bottom:1px solid rgba(233,193,139,.65);background:none;color:var(--paper);font-size:10px;letter-spacing:.17em;text-transform:uppercase;cursor:pointer;transition:gap .3s ease,color .3s ease}
 .open-button:hover{gap:32px;color:var(--gold)}
@@ -96,7 +96,7 @@ align-items:center;justify-content:center}
 .bow:before{left:1px;border-radius:85% 16% 78% 24%;transform:rotate(20deg)}
 .bow:after{right:1px;border-radius:16% 85% 24% 78%;transform:rotate(-20deg)}
 .bow i{position:absolute;left:37px;top:25px;width:15px;height:15px;border-radius:50%;background:#e0e3d9;box-shadow:0 0 14px rgba(255,225,182,.55)}
-.gift-tag{position:absolute;z-index:8;left:50%;top:50%;width:55px;height:38px;display:grid;place-items:center;background:#dfe4dc;color:#334b59;font:italic 19px var(--serif);box-shadow:0 5px 10px rgba(24,13,19,.2);transform:translate(45px,7px) translateZ(81px) rotate(-8deg);border-radius:2px}
+.gift-tag{position:absolute;z-index:8;left:50%;top:50%;width:55px;height:38px;display:grid;place-items:center;background:#dfe4dc;color:#334b59;font:700 19px var(--sans);box-shadow:0 5px 10px rgba(24,13,19,.2);transform:translate(45px,7px) translateZ(81px) rotate(-8deg);border-radius:2px}
 .gift-tag:before{content:"";position:absolute;width:1px;height:31px;left:-10px;top:-18px;background:#c7d4c7;transform:rotate(30deg)}
 #cover.opening .gift-model{transform:rotateX(-12deg) rotateY(-18deg) translateY(-8px) scale(1.025)}
 #cover.opening .lid-group{transform:translate(-50%,-50%) translateY(-98px) rotateX(-118deg) rotateZ(-2deg)}
@@ -126,7 +126,7 @@ align-items:center;justify-content:center}
 .chapter-copy{position:absolute;inset:0 0 0 58%;display:flex;flex-direction:column;justify-content:center;padding:clamp(56px,8vw,120px) clamp(30px,6vw,88px);background:
  radial-gradient(ellipse at 100% 18%,rgba(105,145,151,.19),transparent 45%),
  linear-gradient(135deg,#203346 0%,#172638 100%)}
-.chapter-copy:after{content:attr(data-number);position:absolute;right:5%;bottom:3%;font:500 clamp(150px,24vw,340px)/.8 var(--serif);color:rgba(238,240,233,.04);pointer-events:none}
+.chapter-copy:after{content:attr(data-number);position:absolute;right:5%;bottom:3%;font:700 clamp(150px,24vw,340px)/.8 var(--sans);color:rgba(238,240,233,.04);pointer-events:none}
 .chapter-copy>*{position:relative;z-index:2}
 .chapter-kicker{font-size:8px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:25px}
 .chapter-title{font:800 clamp(47px,6vw,82px)/.91 var(--sans);letter-spacing:-.07em;margin:0 0 24px;max-width:520px}
@@ -145,12 +145,12 @@ align-items:center;justify-content:center}
 .finale-title{font:800 clamp(58px,8.6vw,116px)/.88 var(--sans);letter-spacing:-.075em;margin:22px 0 28px}
 .finale-title em{display:block;color:var(--peach);font-weight:800;font-style:normal}
 .finale-note{font-size:12px;line-height:2.05;color:#d3dcda;max-width:410px;margin:0}
-.finale-sign{margin-top:27px;color:var(--gold);font:italic 22px var(--serif)}
+.finale-sign{margin-top:27px;color:var(--gold);font:700 22px var(--sans)}
 .finale-stamp{position:relative;justify-self:center;width:min(26vw,270px);aspect-ratio:1;border:1px solid rgba(199,212,199,.36);border-radius:50%;display:grid;place-items:center;text-align:center;transform:rotate(-11deg)}
 .finale-stamp:before,.finale-stamp:after{content:"";position:absolute;inset:12px;border:1px solid rgba(241,200,156,.22);border-radius:50%}
 .finale-stamp:after{inset:-14px;border-color:rgba(185,183,208,.16)}
-.stamp-text{font:500 clamp(21px,3vw,37px)/.9 var(--serif);color:var(--paper)}
-.stamp-text span{display:block;color:var(--peach);font-style:italic}
+.stamp-text{font:700 clamp(21px,3vw,37px)/.9 var(--sans);color:var(--paper)}
+.stamp-text span{display:block;color:var(--peach);font-style:normal;font-weight:800}
 .again-button{display:inline-flex;align-items:center;gap:13px;margin-top:34px;padding:0 0 10px;background:none;border:0;border-bottom:1px solid rgba(233,193,139,.65);color:var(--paper);font-size:9px;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}
 .again-button span{color:var(--gold);font-size:17px}
 .particle{position:absolute;z-index:8;width:7px;height:7px;border-radius:50%;pointer-events:none;background:var(--gold);box-shadow:0 0 17px 3px rgba(233,193,139,.55);animation:particle-rise 2.3s ease-out forwards}
@@ -206,16 +206,16 @@ align-items:center;justify-content:center}
 </style>
 </head>
 <body>
-<section class="screen active" id="cover" aria-label="Birthday gift introduction">
+<section class="screen active" id="cover" aria-label="Janvi ke liye birthday surprise">
   <div class="cover-grain"></div><div class="cover-orb"></div><div class="scenery"><div class="aurora"></div><div class="mountain far"></div><div class="mountain mid"></div><div class="mountain near"></div></div>
   <div class="cover-inner">
     <div class="cover-copy">
-      <div class="cover-mark">A little birthday film</div>
-      <h1 class="cover-title">Today is<br><span>all yours,</span> Janvi.</h1>
-      <p class="cover-sub">A small surprise, a few favourite frames, and a whole lot of love.</p>
-      <button class="open-button" id="openGift" type="button">Open your surprise <span class="arrow">↗</span></button>
+      <div class="cover-mark">Janvi ke liye birthday surprise</div>
+      <h1 class="cover-title">Aaj ka din<br><span>sirf tumhara,</span> Janvi.</h1>
+      <p class="cover-sub">Ek chhota sa surprise, kuch pyaari yaadein aur dher saara pyaar.</p>
+      <button class="open-button" id="openGift" type="button">Surprise kholo <span class="arrow">↗</span></button>
     </div>
-    <div class="gift-stage" aria-label="A three-dimensional sunset-coloured gift box">
+    <div class="gift-stage" aria-label="Janvi ke liye 3D birthday gift box">
       <div class="gift-halo"></div><div class="gift-ring"></div><div class="gift-ring ring-two"></div><div class="gift-floor"></div>
       <div class="gift-float">
         <div class="gift-model" id="giftModel">
@@ -231,61 +231,61 @@ align-items:center;justify-content:center}
       </div>
     </div>
   </div>
-  <div class="cover-foot">Made especially for Janvi <span aria-hidden="true">✦</span></div>
+  <div class="cover-foot">Sirf Janvi ke liye <span aria-hidden="true">✦</span></div>
 </section>
 
-<section class="screen chapter" id="chapter1" aria-label="Photo chapter one">
+<section class="screen chapter" id="chapter1" aria-label="Pehli yaad">
   <div class="chapter-visual"><img src="janvi-01.jpg" alt="Janvi in her embroidered outfit"></div>
-  <div class="story-top"><div class="story-brand">A birthday story for Janvi</div><div class="story-counter">01 / 04</div></div>
+  <div class="story-top"><div class="story-brand">Janvi ki birthday story</div><div class="story-counter">01 / 04</div></div>
   <div class="chapter-copy" data-number="01">
-    <div class="chapter-kicker">Frame one · The glow</div>
-    <h2 class="chapter-title">A little more<br><em>golden.</em></h2>
-    <p class="chapter-caption">Some people bring their own light. You just happen to be one of them.</p>
+    <div class="chapter-kicker">Yaad 1 · Tumhari chamak</div>
+    <h2 class="chapter-title">Tumhari smile<br><em>sabse khaas.</em></h2>
+    <p class="chapter-caption">Kuch log apni khushi se mahaul roshan kar dete hain. Tum unmein se ek ho.</p>
     <div class="chapter-rule"></div>
   </div>
 </section>
 
-<section class="screen chapter" id="chapter2" aria-label="Photo chapter two">
+<section class="screen chapter" id="chapter2" aria-label="Doosri yaad">
   <div class="chapter-visual"><img src="janvi-02.jpg" alt="Janvi smiling in a candid photograph"></div>
   <div class="story-top"><div class="story-brand">A birthday story for Janvi</div><div class="story-counter">02 / 04</div></div>
   <div class="chapter-copy" data-number="02">
-    <div class="chapter-kicker">Frame two · The moment</div>
-    <h2 class="chapter-title">That smile.<br><em>Keep it.</em></h2>
-    <p class="chapter-caption">More of the laughs that sneak up on you. More moments that turn into favourite memories.</p>
+    <div class="chapter-kicker">Yaad 2 · Woh pal</div>
+    <h2 class="chapter-title">Yeh smile<br><em>hamesha rahe.</em></h2>
+    <p class="chapter-caption">Aise hi haste rehna. Aur bhi bahut saare pal banana jo hamesha yaad rahein.</p>
     <div class="chapter-rule"></div>
   </div>
 </section>
 
-<section class="screen chapter" id="chapter3" aria-label="Photo chapter three">
+<section class="screen chapter" id="chapter3" aria-label="Teesri yaad">
   <div class="chapter-visual"><img src="janvi-03.jpg" alt="Janvi wearing sunglasses"></div>
   <div class="story-top"><div class="story-brand">A birthday story for Janvi</div><div class="story-counter">03 / 04</div></div>
   <div class="chapter-copy" data-number="03">
-    <div class="chapter-kicker">Frame three · The attitude</div>
-    <h2 class="chapter-title">A little bold.<br><em>Entirely you.</em></h2>
-    <p class="chapter-caption">Keep the confidence, the curiosity, and that unmistakable way of making things your own.</p>
+    <div class="chapter-kicker">Yaad 3 · Tumhara andaaz</div>
+    <h2 class="chapter-title">Thodi si bindass.<br><em>Bilkul apni.</em></h2>
+    <p class="chapter-caption">Apna confidence, apni masti aur apna alag andaaz kabhi mat khona.</p>
     <div class="chapter-rule"></div>
   </div>
 </section>
 
-<section class="screen" id="finale" aria-label="Birthday message for Janvi">
+<section class="screen" id="finale" aria-label="Janvi ke liye birthday message">
   <div class="scenery"><div class="aurora"></div><div class="mountain far"></div><div class="mountain mid"></div><div class="mountain near"></div></div><div class="finale-sun"></div>
   <div class="story-top"><div class="story-brand">A birthday story for Janvi</div><div class="story-counter">04 / 04</div></div>
   <div class="finale-inner">
     <div class="finale-copy">
-      <div class="eyebrow">And the wish is...</div>
-      <h2 class="finale-title">More life.<br><em>More light.</em><br>More you.</h2>
-      <p class="finale-note">May the year ahead bring you new places, unexpected adventures, people who show up, and countless reasons to smile. Keep being wonderfully, unapologetically you.</p>
-      <div class="finale-sign">Happy birthday, Janvi. ♡</div>
-      <button class="again-button" id="replay" type="button">Relive the little film <span>↗</span></button>
+      <div class="eyebrow">Dil se ek wish...</div>
+      <h2 class="finale-title">Dher saari<br><em>khushiyaan.</em><br>Bas tum jaisi.</h2>
+      <p class="finale-note">Aane wala saal tumhare liye naye experiences, dher saari masti, achhe log aur muskurane ke hazaar bahaane laaye. Hamesha aisi hi rehna — khush, confident aur bindass.</p>
+      <div class="finale-sign">Janvi, janamdin ki bahut bahut badhai. ♡</div>
+      <button class="again-button" id="replay" type="button">Phir se dekho <span>↗</span></button>
     </div>
-    <div class="finale-stamp" aria-hidden="true"><div class="stamp-text">made with<span>love</span>for you</div></div>
+    <div class="finale-stamp" aria-hidden="true"><div class="stamp-text">sirf<span>pyaar</span>tumhare liye</div></div>
   </div>
 </section>
 
 <nav class="story-controls" id="storyControls" aria-label="Story navigation" hidden>
-  <button class="nav-button back" id="previous" type="button"><span class="nav-arrow">←</span> Back</button>
+  <button class="nav-button back" id="previous" type="button"><span class="nav-arrow">←</span> Peeche</button>
   <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
-  <button class="nav-button" id="next" type="button">Continue <span class="nav-arrow">→</span></button>
+  <button class="nav-button" id="next" type="button">Aage <span class="nav-arrow">→</span></button>
 </nav>
 <div id="particles" aria-hidden="true"></div>
 
@@ -339,7 +339,7 @@ align-items:center;justify-content:center}
     if (current > 0 && current < 4) {
       progress.style.width = (current / 4 * 100) + '%';
       previous.disabled = false;
-      next.innerHTML = 'Continue <span class="nav-arrow">→</span>';
+      next.innerHTML = 'Aage <span class="nav-arrow">→</span>';
     }
     if (current === 4) {
       progress.style.width = '100%';
