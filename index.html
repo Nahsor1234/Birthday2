@@ -47,7 +47,7 @@ align-items:center;justify-content:center}
 .open-button:hover{gap:32px;color:var(--gold)}
 .open-button .arrow{font-size:17px;line-height:10px;color:var(--gold)}
 .cover-foot{position:absolute;left:clamp(30px,6vw,76px);bottom:24px;color:rgba(246,238,228,.37);font-size:8px;letter-spacing:.2em;text-transform:uppercase}
-.gift-stage{height:min(73vh,690px);min-height:390px;position:relative;display:grid;place-items:center;perspective:1100px;isolation:isolate}
+.gift-stage{cursor:pointer;height:min(73vh,690px);min-height:390px;position:relative;display:grid;place-items:center;perspective:1100px;isolation:isolate}
 .gift-halo{position:absolute;width:min(82%,520px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(226,151,112,.22),rgba(185,91,73,.1) 38%,transparent 69%);filter:blur(16px)}
 .gift-ring{position:absolute;width:min(82%,510px);height:min(32%,190px);border:1px solid rgba(233,193,139,.22);border-radius:50%;transform:rotate(-18deg) translateY(65px);box-shadow:0 0 38px rgba(207,123,94,.08)}
 .gift-ring.ring-two{width:min(65%,410px);height:min(23%,130px);transform:rotate(24deg) translateY(86px);border-color:rgba(232,177,141,.17)}
@@ -87,7 +87,7 @@ align-items:center;justify-content:center}
 .story-brand{display:flex;align-items:center;gap:10px}
 .story-brand:before{content:"";width:22px;height:1px;background:var(--gold)}
 .story-counter{font-variant-numeric:tabular-nums}
-.story-controls{position:absolute;z-index:25;left:clamp(20px,4vw,54px);right:clamp(20px,4vw,54px);bottom:clamp(20px,4vh,38px);display:flex;align-items:center;gap:22px}
+.story-controls[hidden]{display:none}.story-controls{position:absolute;z-index:25;left:clamp(20px,4vw,54px);right:clamp(20px,4vw,54px);bottom:clamp(20px,4vh,38px);display:flex;align-items:center;gap:22px}
 .progress-track{height:2px;flex:1;background:rgba(246,238,228,.2);position:relative;overflow:hidden}
 .progress-fill{position:absolute;inset:0 auto 0 0;width:25%;background:var(--gold);transition:width .7s cubic-bezier(.2,.7,.2,1)}
 .nav-button{border:0;background:none;color:var(--paper);padding:8px 0;display:inline-flex;align-items:center;gap:11px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
@@ -325,7 +325,7 @@ align-items:center;justify-content:center}
     }
   }
 
-  openButton.addEventListener('click', () => {
+  const startSurprise = () => {
     if (cover.classList.contains('opening')) return;
     openButton.disabled = true;
     cover.classList.add('opening');
@@ -333,6 +333,15 @@ align-items:center;justify-content:center}
     const rect = box.getBoundingClientRect();
     burst(26, rect.left + rect.width * .5, rect.top + rect.height * .48);
     transitionTimer = window.setTimeout(() => show(1), reduceMotion ? 20 : 1450);
+  };
+  openButton.addEventListener('click', startSurprise);
+  const giftStage = document.querySelector('.gift-stage');
+  giftStage.setAttribute('role', 'button');
+  giftStage.setAttribute('tabindex', '0');
+  giftStage.setAttribute('aria-label', 'Open Janvi’s birthday gift');
+  giftStage.addEventListener('click', startSurprise);
+  giftStage.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); startSurprise(); }
   });
 
   next.addEventListener('click', () => show(current + 1));
