@@ -8,7 +8,7 @@
 <title>For Janvi — A Birthday Film</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#19151d;--deep:#211923;--plum:#392633;--wine:#603b43;
@@ -40,8 +40,8 @@ align-items:center;justify-content:center}
 .cover-copy{position:relative;z-index:3;padding-bottom:2vh}
 .cover-mark{display:flex;align-items:center;gap:12px;margin-bottom:clamp(30px,5vw,58px);color:rgba(246,238,228,.62);font-size:9px;letter-spacing:.2em;text-transform:uppercase}
 .cover-mark:before{content:"";width:28px;height:1px;background:var(--clay)}
-.cover-title{font:500 clamp(62px,8.1vw,116px)/.83 var(--serif);letter-spacing:-.065em;margin:22px 0 23px;max-width:650px}
-.cover-title span{display:block;color:var(--peach);font-style:italic;margin-left:.55em}
+.cover-title{font:800 clamp(62px,8.1vw,116px)/.88 var(--sans);letter-spacing:-.075em;margin:22px 0 23px;max-width:650px}
+.cover-title span{display:block;color:var(--peach);font-style:normal;margin-left:.55em}
 .cover-sub{max-width:320px;color:#cbb9ae;font-size:12px;line-height:1.9;letter-spacing:.015em;margin:0 0 30px}
 .open-button{display:inline-flex;align-items:center;gap:23px;padding:0 0 12px;border:0;border-bottom:1px solid rgba(233,193,139,.65);background:none;color:var(--paper);font-size:10px;letter-spacing:.17em;text-transform:uppercase;cursor:pointer;transition:gap .3s ease,color .3s ease}
 .open-button:hover{gap:32px;color:var(--gold)}
@@ -62,8 +62,8 @@ align-items:center;justify-content:center}
 .box-left{width:156px;height:160px;transform:translate(-50%,-50%) rotateY(-90deg) translateZ(110px);background:linear-gradient(140deg,#a95b55,#6e3c47)}
 .box-top{width:220px;height:156px;transform:translate(-50%,-50%) rotateX(90deg) translateZ(80px);background:linear-gradient(90deg,transparent 43%,#efd0a5 43% 57%,transparent 57%),linear-gradient(145deg,#e3a37f,#bd6e62)}
 .box-bottom{width:220px;height:156px;transform:translate(-50%,-50%) rotateX(-90deg) translateZ(80px);background:#75414a}
-.lid-group{position:absolute;left:50%;top:50%;width:240px;height:36px;transform-style:preserve-3d;transform-origin:50% 50% -88px;transform:translate(-50%,-50%) translateY(-98px);transition:transform 1.2s cubic-bezier(.18,.72,.18,1)}
-.lid-face{position:absolute;left:50%;top:50%;backface-visibility:hidden;border:1px solid rgba(255,231,204,.38)}
+.lid-group{position:absolute;left:50%;top:50%;width:240px;height:36px;transform-style:preserve-3d;transform-origin:50% 0%;transform:translate(-50%,-50%) translateY(-98px);transition:transform 1.35s cubic-bezier(.2,.78,.18,1);will-change:transform;backface-visibility:visible}
+.lid-face{position:absolute;left:50%;top:50%;backface-visibility:hidden;border:1px solid rgba(255,231,204,.28);transform-style:preserve-3d}
 .lid-front{width:240px;height:36px;transform:translate(-50%,-50%) translateZ(88px);background:linear-gradient(90deg,transparent 44%,#f4d5aa 44% 57%,transparent 57%),linear-gradient(110deg,#d99070,#c27463)}
 .lid-back{width:240px;height:36px;transform:translate(-50%,-50%) rotateY(180deg) translateZ(88px);background:#99505a}
 .lid-right{width:176px;height:36px;transform:translate(-50%,-50%) rotateY(90deg) translateZ(120px);background:#9e5360}
@@ -76,9 +76,9 @@ align-items:center;justify-content:center}
 .bow i{position:absolute;left:37px;top:25px;width:15px;height:15px;border-radius:50%;background:#f6d8aa;box-shadow:0 0 14px rgba(255,225,182,.55)}
 .gift-tag{position:absolute;z-index:8;left:50%;top:50%;width:55px;height:38px;display:grid;place-items:center;background:#f2d9b8;color:#70424a;font:italic 19px var(--serif);box-shadow:0 5px 10px rgba(24,13,19,.2);transform:translate(45px,7px) translateZ(81px) rotate(-8deg);border-radius:2px}
 .gift-tag:before{content:"";position:absolute;width:1px;height:31px;left:-10px;top:-18px;background:#e9c18b;transform:rotate(30deg)}
-#cover.opening .gift-model{transform:rotateX(-12deg) rotateY(-18deg) translateY(-18px) scale(1.04)}
-#cover.opening .lid-group{transform:translate(-50%,-50%) translateY(-130px) rotateX(122deg) rotateZ(-5deg)}
-#cover.opening .bow{transform:translate(-50%,-50%) translateY(-183px) translateZ(-32px) rotateZ(18deg);opacity:0}
+#cover.opening .gift-model{transform:rotateX(-12deg) rotateY(-18deg) translateY(-8px) scale(1.025)}
+#cover.opening .lid-group{transform:translate(-50%,-50%) translateY(-98px) rotateX(-118deg) rotateZ(-2deg)}
+#cover.opening .bow{transform:translate(-50%,-50%) translateY(-153px) translateZ(16px) rotateZ(12deg) scale(.8);opacity:0}
 #cover.opening .gift-halo{animation:halo-bloom 1.3s ease-out both}
 @keyframes halo-bloom{to{transform:scale(1.55);opacity:0}}
 /* Shared story navigation */
@@ -107,8 +107,8 @@ align-items:center;justify-content:center}
 .chapter-copy:after{content:attr(data-number);position:absolute;right:5%;bottom:3%;font:500 clamp(150px,24vw,340px)/.8 var(--serif);color:rgba(246,238,228,.035);pointer-events:none}
 .chapter-copy>*{position:relative;z-index:2}
 .chapter-kicker{font-size:8px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:25px}
-.chapter-title{font:500 clamp(47px,6vw,82px)/.86 var(--serif);letter-spacing:-.045em;margin:0 0 24px;max-width:520px}
-.chapter-title em{font-weight:400;color:var(--peach)}
+.chapter-title{font:800 clamp(47px,6vw,82px)/.91 var(--sans);letter-spacing:-.07em;margin:0 0 24px;max-width:520px}
+.chapter-title em{font-weight:800;color:var(--peach);font-style:normal}
 .chapter-caption{font-size:11px;line-height:2;letter-spacing:.02em;color:#cbb9ae;max-width:285px;margin:0}
 .chapter-rule{width:35px;height:1px;background:var(--clay);margin:30px 0 0}
 /* Closing scene — not a card, a typographic finale with a warm horizon */
@@ -120,8 +120,8 @@ align-items:center;justify-content:center}
 .finale-sun:after{content:"";position:absolute;inset:-7%;border:1px solid rgba(241,200,156,.22);border-radius:50%;transform:scaleY(.42) rotate(-22deg)}
 .finale-inner{position:relative;z-index:3;width:min(1080px,100%);padding:clamp(30px,7vw,90px);display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:5vw}
 .finale-copy{max-width:600px}
-.finale-title{font:500 clamp(58px,8.6vw,116px)/.82 var(--serif);letter-spacing:-.06em;margin:22px 0 28px}
-.finale-title em{display:block;color:var(--peach);font-weight:400}
+.finale-title{font:800 clamp(58px,8.6vw,116px)/.88 var(--sans);letter-spacing:-.075em;margin:22px 0 28px}
+.finale-title em{display:block;color:var(--peach);font-weight:800;font-style:normal}
 .finale-note{font-size:12px;line-height:2.05;color:#e0cfc2;max-width:410px;margin:0}
 .finale-sign{margin-top:27px;color:var(--gold);font:italic 22px var(--serif)}
 .finale-stamp{position:relative;justify-self:center;width:min(26vw,270px);aspect-ratio:1;border:1px solid rgba(241,200,156,.35);border-radius:50%;display:grid;place-items:center;text-align:center;transform:rotate(-11deg)}
@@ -137,7 +137,7 @@ align-items:center;justify-content:center}
   .cover-inner{grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:0;padding:34px 25px 58px;min-height:100svh}
   .cover-copy{text-align:center;padding:3vh 0 0}
   .cover-mark{justify-content:center;margin-bottom:18px;font-size:8px}
-  .cover-title{font-size:clamp(54px,14vw,80px);margin:15px auto 14px;line-height:.82}
+  .cover-title{font-size:clamp(48px,12.5vw,76px);margin:15px auto 14px;line-height:.9}
   .cover-title span{margin-left:.2em}
   .cover-sub{margin:0 auto 10px;font-size:10px;max-width:280px}
   .open-button{font-size:9px}
@@ -151,7 +151,7 @@ align-items:center;justify-content:center}
   .chapter-copy{inset:61% 0 0;display:flex;justify-content:flex-start;padding:30px 28px 105px;background:linear-gradient(180deg,rgba(33,25,35,.2),#211923 17%,#211923)}
   .chapter-copy:after{font-size:160px;right:5%;bottom:-5%}
   .chapter-kicker{margin-bottom:13px;font-size:8px}
-  .chapter-title{font-size:clamp(43px,11vw,63px);margin-bottom:12px;max-width:350px}
+  .chapter-title{font-size:clamp(39px,10vw,59px);margin-bottom:12px;max-width:350px}
   .chapter-caption{font-size:10px;line-height:1.75;max-width:340px}
   .chapter-rule{margin-top:15px;width:27px}
   .story-top{padding:17px 22px}
@@ -161,7 +161,7 @@ align-items:center;justify-content:center}
   .progress-track{min-width:28px}
   .finale-inner{grid-template-columns:1fr;gap:24px;padding:65px 28px 82px}
   .finale-copy{text-align:left}
-  .finale-title{font-size:clamp(56px,14vw,86px);margin:17px 0 21px}
+  .finale-title{font-size:clamp(48px,12.5vw,80px);margin:17px 0 21px}
   .finale-note{font-size:10px;max-width:330px}
   .finale-sign{margin-top:16px;font-size:20px}
   .finale-stamp{position:absolute;width:130px;right:24px;top:22%;opacity:.58}
