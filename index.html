@@ -3,56 +3,140 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f3eddf">
-<title>For Janvi — A little birthday edition</title>
+<meta name="theme-color" content="#f7f0e9">
+<title>Happy Birthday, Janvi</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
-:root{--paper:#f3eddf;--paper2:#e7dcc7;--ink:#182a47;--blue:#244fba;--orange:#ef6b42;--yellow:#f2c85b;--line:rgba(24,42,71,.22);--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--mono:"DM Mono",monospace}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);overflow-x:hidden}button{font:inherit}
-.grain{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E")}
-.mast{display:flex;justify-content:space-between;align-items:center;padding:21px clamp(20px,5vw,72px);border-bottom:1px solid var(--line);font:10px var(--mono);letter-spacing:.13em;text-transform:uppercase}.mark{display:flex;align-items:center;gap:10px}.dot{width:8px;height:8px;background:var(--orange);border-radius:50%}
-.cover{max-width:1380px;min-height:calc(100svh - 60px);margin:auto;padding:clamp(30px,6vw,78px) clamp(20px,5vw,72px) 58px;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,76px);align-items:center}
-.kicker{font:10px var(--mono);letter-spacing:.17em;text-transform:uppercase;color:var(--blue);display:flex;align-items:center;gap:10px}.kicker:before{content:"";width:27px;height:1px;background:var(--orange)}
-h1{font-size:clamp(76px,13vw,188px);line-height:.77;letter-spacing:-.095em;margin:32px 0 20px;font-weight:900;color:var(--blue);text-transform:uppercase}h1 span{display:block}h1 .script{font:600 italic clamp(64px,10vw,145px)/.95 var(--serif);text-transform:none;letter-spacing:-.075em;color:var(--orange);margin-left:.1em}
-.subline{max-width:370px;font:italic clamp(17px,2vw,23px)/1.48 var(--serif);margin:24px 0 32px}
-.open-btn{border:0;background:var(--ink);color:white;padding:16px 20px;display:inline-flex;align-items:center;gap:28px;cursor:pointer;transition:transform .22s,background .22s;border-radius:1px}.open-btn:hover{background:var(--blue);transform:translateY(-3px)}.open-btn span:first-child{font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase}.arrow{font-size:20px}
-.cover-photo{position:relative;max-width:540px;width:100%;margin:auto;padding:13px 13px 48px;background:var(--paper2);transform:rotate(1.7deg);box-shadow:12px 15px 0 rgba(24,42,71,.09)}.cover-photo:before{content:"";position:absolute;inset:7px;border:1px solid rgba(24,42,71,.2);pointer-events:none}.cover-photo img{display:block;width:100%;height:min(68svh,690px);object-fit:cover;object-position:center 22%;filter:saturate(.88)}.caption{position:absolute;bottom:15px;left:23px;right:20px;display:flex;justify-content:space-between;font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase}.caption b{font:italic 17px var(--serif);letter-spacing:0;text-transform:none}.stamp{position:absolute;right:-22px;top:13%;width:82px;height:82px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;text-align:center;font:9px/1.25 var(--mono);letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--ink);box-shadow:3px 4px 0 var(--ink)}
-.cover-index{position:absolute;left:clamp(20px,5vw,72px);bottom:18px;font:9px var(--mono);letter-spacing:.13em;color:rgba(24,42,71,.65)}
-.inside{display:none;min-height:100svh;background:var(--blue);color:white;padding-bottom:70px}.inside.show{display:block;animation:pageIn .65s cubic-bezier(.2,.75,.2,1) both}.inside .mast{border-color:rgba(255,255,255,.25);color:#f6efdf}.inside .dot{background:var(--yellow)}
-@keyframes pageIn{from{opacity:0;clip-path:inset(0 0 100% 0)}to{opacity:1;clip-path:inset(0)}}
-.wrap{max-width:1240px;margin:auto;padding:clamp(36px,7vw,86px) clamp(20px,5vw,72px)}.tag{font:10px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#d7e1ff}
-h2{font:600 clamp(48px,8vw,106px)/.94 var(--serif);letter-spacing:-.06em;max-width:850px;margin:27px 0 17px}h2 em{color:var(--yellow)}.intro{font-size:15px;line-height:1.7;color:#e0e8fa;max-width:520px}
-.photo-layout{display:grid;grid-template-columns:1.08fr .92fr;gap:24px;margin:55px 0 62px;align-items:start}.print{background:#f1e9da;color:var(--ink);padding:10px 10px 13px;box-shadow:10px 12px 0 rgba(10,23,49,.2)}.print.main{transform:rotate(-1.1deg)}.print img{display:block;width:100%;height:560px;object-fit:cover;object-position:center 22%}.print figcaption{display:flex;justify-content:space-between;padding:12px 3px 1px;font:9px var(--mono);letter-spacing:.09em;text-transform:uppercase}
-.side-prints{display:flex;flex-direction:column;gap:23px;padding-top:34px}.print.small{padding:8px 8px 30px;position:relative}.print.small:first-child{transform:rotate(2deg)}.print.small:last-child{transform:rotate(-2deg);margin-left:12%}.print.small img{height:285px}.print.small span{position:absolute;bottom:8px;left:13px;font:italic 14px var(--serif)}
-.message{display:grid;grid-template-columns:.7fr 1.3fr;gap:30px;border-top:1px solid rgba(255,255,255,.35);padding-top:33px}.message-label{font:10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#d7e1ff}.message-copy{font:clamp(22px,3.2vw,37px)/1.4 var(--serif);max-width:760px}.message-copy strong{color:var(--yellow);font-weight:600}.signoff{font:italic 19px var(--serif);margin-top:24px;color:#d7e1ff}
-.endline{margin-top:66px;padding-top:16px;border-top:1px solid rgba(255,255,255,.3);display:flex;justify-content:space-between;align-items:center;font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#d7e1ff}.again{border:1px solid rgba(255,255,255,.65);background:transparent;color:white;padding:11px 14px;font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}.again:hover{background:white;color:var(--blue)}
-@media(max-width:760px){.mast{padding:17px 20px;font-size:9px}.cover{grid-template-columns:1fr;min-height:auto;padding:39px 22px 72px;gap:34px}h1{font-size:clamp(78px,23vw,132px);margin:26px 0 14px}h1 .script{font-size:.9em}.subline{font-size:19px;margin:18px 0 25px}.cover-photo{width:83%;max-width:390px;margin:0 6% 0 auto;padding:10px 10px 40px}.cover-photo img{height:54svh;max-height:530px}.stamp{width:70px;height:70px;right:-17px}.cover-index{bottom:17px}.wrap{padding:40px 20px 48px}h2{font-size:clamp(48px,13.5vw,74px);margin-top:24px}.photo-layout{grid-template-columns:1fr;gap:19px;margin:37px 0 47px}.print.main img{height:440px}.side-prints{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0}.print.small:last-child{margin-left:0}.print.small{padding:7px 7px 27px}.print.small img{height:220px}.print.small span{font-size:12px;left:10px;bottom:7px}.message{grid-template-columns:1fr;gap:15px;padding-top:25px}.message-copy{font-size:25px}.endline{margin-top:46px;gap:12px;align-items:flex-start}}
-@media(max-width:380px){h1{font-size:73px}.print.main img{height:380px}.print.small img{height:175px}}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{--bg:#f7f0e9;--paper:#fffaf5;--ink:#493b3d;--muted:#897779;--rose:#c9828c;--rose-dark:#a95e6b;--blush:#efd7d5;--peach:#e9b9a6;--sage:#a8ad96;--line:#e9dcd5;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);overflow-x:hidden}
+button{font:inherit}
+button:focus-visible{outline:3px solid var(--rose-dark);outline-offset:5px}
+.page{min-height:100svh;position:relative;overflow:hidden}
+.page:before,.page:after{content:"";position:absolute;border:1px solid rgba(201,130,140,.23);border-radius:50%;pointer-events:none}
+.page:before{width:430px;height:430px;top:-260px;left:-190px}
+.page:after{width:540px;height:540px;right:-360px;bottom:-300px}
+.cover{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:36px 22px 48px;position:relative;z-index:1}
+.eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose-dark);font-weight:600}
+h1{font:500 clamp(45px,10vw,82px)/1.04 var(--serif);letter-spacing:-.045em;margin:19px 0 7px;color:var(--ink)}
+h1 em{color:var(--rose-dark);font-weight:500}
+.subtitle{font:italic 16px/1.5 var(--serif);color:var(--muted);margin:0 0 27px}
+.gift-button{position:relative;display:block;width:min(72vw,270px);height:260px;border:0;background:transparent;cursor:pointer;margin:3px auto 18px;padding:0;touch-action:manipulation}
+.gift{position:absolute;width:190px;height:155px;left:50%;top:80px;transform:translateX(-50%);transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.gift-base{position:absolute;left:0;right:0;bottom:0;height:120px;background:var(--rose);border-radius:5px 5px 9px 9px;box-shadow:0 16px 28px rgba(111,73,75,.16)}
+.gift-base:before{content:"";position:absolute;left:77px;top:0;width:36px;height:100%;background:#f5dfc9}
+.gift-lid{position:absolute;z-index:2;left:-9px;top:17px;width:208px;height:39px;border-radius:5px;background:var(--rose-dark);box-shadow:0 5px 0 rgba(100,57,64,.08);transform-origin:14px 34px;transition:transform .65s cubic-bezier(.2,.75,.25,1)}
+.gift-lid:before{content:"";position:absolute;left:86px;top:0;width:36px;height:100%;background:#f5dfc9}
+.bow{position:absolute;z-index:3;top:-9px;left:50%;width:72px;height:35px;transform:translateX(-50%)}
+.bow:before,.bow:after{content:"";position:absolute;top:0;width:34px;height:24px;border:8px solid #f5dfc9}
+.bow:before{left:0;border-radius:80% 20% 70% 30%;transform:rotate(18deg)}
+.bow:after{right:0;border-radius:20% 80% 30% 70%;transform:rotate(-18deg)}
+.bow i{position:absolute;left:29px;top:17px;width:15px;height:15px;background:#f5dfc9;border-radius:50%}
+.gift-button:active .gift{transform:translateX(-50%) scale(.97)}
+.gift-button:after{content:"";position:absolute;left:50%;top:233px;width:150px;height:15px;border-radius:50%;background:rgba(105,75,73,.12);filter:blur(7px);transform:translateX(-50%)}
+.tap{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose-dark);font-weight:600}
+.tap:after{content:"";display:block;width:1px;height:24px;background:var(--rose);margin:12px auto 0;opacity:.65}
+.corner{position:absolute;width:7px;height:7px;border:1px solid var(--peach);transform:rotate(45deg)}
+.c1{top:24%;left:15%}.c2{top:36%;right:13%}.c3{bottom:18%;left:23%}.c4{bottom:22%;right:20%}
+.inside{display:none;min-height:100svh;background:var(--bg);position:relative}
+.inside.visible{display:block;animation:arrive .8s ease both}
+@keyframes arrive{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.inner{max-width:1050px;margin:auto;padding:58px 24px 70px}
+.inner-head{text-align:center;margin-bottom:36px}
+.inner-head .eyebrow{margin-bottom:13px}
+.inner-head h2{font:500 clamp(37px,7vw,62px)/1.08 var(--serif);letter-spacing:-.04em;margin:0}
+.inner-head h2 em{color:var(--rose-dark)}
+.gallery{display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:center}
+.photo{margin:0;background:var(--paper);padding:10px 10px 12px;box-shadow:0 12px 32px rgba(93,66,66,.09)}
+.photo img{display:block;width:100%;object-fit:cover}
+.photo.primary{transform:rotate(-1.2deg)}
+.photo.primary img{height:560px;object-position:center 22%}
+.photo-stack{display:grid;gap:18px}
+.photo.secondary:first-child{transform:rotate(1.4deg)}
+.photo.secondary:last-child{transform:rotate(-1.4deg);margin-left:12%}
+.photo.secondary img{height:250px}
+.message{max-width:700px;margin:62px auto 0;text-align:center;padding:35px 28px 30px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.message h3{font:italic 500 19px var(--serif);color:var(--rose-dark);margin:0 0 16px}
+.message p{font:500 clamp(20px,3.4vw,29px)/1.55 var(--serif);margin:0;color:var(--ink)}
+.message .sign{font:italic 17px var(--serif);color:var(--muted);margin-top:18px}
+.replay{display:block;margin:30px auto 0;border:1px solid var(--rose);color:var(--rose-dark);background:transparent;padding:12px 18px;border-radius:30px;font-size:10px;letter-spacing:.13em;text-transform:uppercase;cursor:pointer;transition:background .2s,color .2s}
+.replay:hover{background:var(--rose-dark);color:white}
+@media(max-width:680px){
+ .cover{padding-top:45px;padding-bottom:40px}
+ h1{font-size:clamp(48px,13vw,70px)}
+ .gift-button{height:245px;width:260px;margin-top:0}
+ .gift{top:75px}
+ .inner{padding:45px 19px 55px}
+ .inner-head{margin-bottom:27px}
+ .gallery{grid-template-columns:1fr;gap:16px}
+ .photo.primary img{height:min(112vw,490px)}
+ .photo-stack{grid-template-columns:1fr 1fr;gap:12px}
+ .photo.secondary:last-child{margin-left:0}
+ .photo.secondary img{height:230px}
+ .message{margin-top:44px;padding:28px 12px}
+}
+@media(max-width:380px){.photo.secondary img{height:180px}.message p{font-size:20px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
-<div class="grain" aria-hidden="true"></div>
-<main id="cover">
-<header class="mast"><div class="mark"><i class="dot"></i>A LITTLE EDITION</div><div>NO. 01 / FOR JANVI</div></header>
-<section class="cover">
-<div><div class="kicker">A day worth keeping</div><h1><span>HAPPY</span><span class="script">birthday,</span><span>JANVI.</span></h1><p class="subline">A small collection of photographs, good wishes, and one very special day.</p><button class="open-btn" id="open" type="button"><span>Open your birthday card</span><span class="arrow">↗</span></button></div>
-<div class="cover-photo"><img src="janvi-01.jpg" alt="Janvi — portrait"><div class="caption"><b>the birthday girl</b><span>01 / 03</span></div><div class="stamp">MADE<br>FOR YOU<br>✳</div></div>
-</section><div class="cover-index">A NOTE FROM YOUR FAMILY · TURN THE PAGE ↘</div>
+<main class="page" id="cover">
+<section class="cover" aria-label="Birthday card cover">
+<span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+<div class="eyebrow">A little surprise for you</div>
+<h1>Happy Birthday,<br><em>Janvi</em></h1>
+<p class="subtitle">A little something made with love.</p>
+<button class="gift-button" id="openGift" type="button" aria-label="Open Janvi's birthday gift">
+<span class="gift" aria-hidden="true"><span class="gift-base"></span><span class="gift-lid"></span><span class="bow"><i></i></span></span>
+</button>
+<div class="tap">Tap to open</div>
+</section>
 </main>
 <section class="inside" id="inside" aria-hidden="true">
-<header class="mast"><div class="mark"><i class="dot"></i>THE JANVI EDITION</div><div>EST. TODAY · ALWAYS LOVED</div></header>
-<div class="wrap"><div class="tag">01 — A little note for you</div><h2>Today, the world gets a little <em>more Janvi.</em></h2><p class="intro">Three moments, one celebration, and a reminder that you deserve all the lovely things life has to offer.</p>
-<div class="photo-layout">
-<figure class="print main"><img src="janvi-02.jpg" alt="Janvi smiling"><figcaption><span>the kind of smile to remember</span><span>02</span></figcaption></figure>
-<div class="side-prints"><figure class="print small"><img src="janvi-03.jpg" alt="Janvi in sunglasses"><span>in your own style</span></figure><figure class="print small"><img src="janvi-01.jpg" alt="A portrait of Janvi"><span>one for the album</span></figure></div>
+<div class="inner">
+<header class="inner-head"><div class="eyebrow">For you, Janvi</div><h2>Today is all <em>about you.</em></h2></header>
+<div class="gallery">
+<figure class="photo primary"><img src="janvi-01.jpg" alt="Janvi in a beautiful embroidered outfit"></figure>
+<div class="photo-stack">
+<figure class="photo secondary"><img src="janvi-02.jpg" alt="Janvi smiling"></figure>
+<figure class="photo secondary"><img src="janvi-03.jpg" alt="Janvi wearing sunglasses"></figure>
 </div>
-<div class="message"><div class="message-label">A birthday wish<br>just for you</div><div class="message-copy">Dear Janvi,<br><br>May this year bring you <strong>new reasons to smile</strong>, beautiful memories, exciting little adventures, and the courage to chase everything you dream about. Keep being yourself, keep shining in your own way, and never forget how loved you are.<div class="signoff">Wishing you the happiest birthday. ♡</div></div></div>
-<footer class="endline"><span>Made with love · Just for Janvi</span><button class="again" id="again" type="button">Back to cover ↗</button></footer>
-</div></section>
+</div>
+<div class="message">
+<h3>Dear Janvi,</h3>
+<p>May your days be full of laughter, your heart full of happiness, and the year ahead bring you everything you've been wishing for. Keep smiling and shining just the way you do.</p>
+<div class="sign">Wishing you the happiest birthday. ♡</div>
+</div>
+<button class="replay" id="replay" type="button">Replay the surprise</button>
+</div>
+</section>
 <script>
+const cover=document.getElementById('cover');
 const inside=document.getElementById('inside');
-document.getElementById('open').addEventListener('click',()=>{inside.classList.add('show');inside.setAttribute('aria-hidden','false');setTimeout(()=>inside.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}),50)});
-document.getElementById('again').addEventListener('click',()=>{inside.classList.remove('show');inside.setAttribute('aria-hidden','true');document.getElementById('cover').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+const gift=document.getElementById('openGift');
+const reduce=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+gift.addEventListener('click',()=>{
+ if(gift.disabled)return;
+ gift.disabled=true;
+ gift.querySelector('.gift-lid').style.transform='translate(-8px,-42px) rotate(-24deg)';
+ gift.querySelector('.gift').style.transform='translateX(-50%) translateY(9px) scale(.92)';
+ setTimeout(()=>{
+  cover.style.display='none';
+  inside.classList.add('visible');
+  inside.setAttribute('aria-hidden','false');
+  window.scrollTo({top:0,behavior:reduce()?'auto':'smooth'});
+ },reduce()?20:520);
+});
+document.getElementById('replay').addEventListener('click',()=>{
+ inside.classList.remove('visible');
+ inside.setAttribute('aria-hidden','true');
+ cover.style.display='block';
+ gift.disabled=false;
+ gift.querySelector('.gift-lid').style.transform='';
+ gift.querySelector('.gift').style.transform='';
+ window.scrollTo({top:0,behavior:reduce()?'auto':'smooth'});
+});
 </script>
-</body></html>
+</body>
+</html>
