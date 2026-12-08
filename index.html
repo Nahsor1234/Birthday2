@@ -21,24 +21,35 @@
 h1{font:500 clamp(48px,10vw,86px)/1.03 var(--serif);letter-spacing:-.045em;margin:17px 0 8px;color:var(--cream)}
 h1 em{color:var(--apricot);font-weight:500}
 .sub{font:italic 15px var(--serif);color:#e5cfc2;margin:0 0 18px}
-.giftButton{width:230px;height:230px;border:0;background:transparent;position:relative;cursor:pointer;z-index:2;touch-action:manipulation}
-.gift{position:absolute;width:160px;height:132px;left:50%;top:65px;transform:translateX(-50%);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.boxBase{position:absolute;bottom:0;left:0;right:0;height:102px;border-radius:4px 4px 8px 8px;background:linear-gradient(110deg,#b66e68,#d28b75);box-shadow:0 20px 35px rgba(23,15,28,.3)}
-.boxBase:before{content:"";position:absolute;left:67px;top:0;width:27px;height:100%;background:#f1c9a3}
-.boxLid{position:absolute;z-index:2;left:-8px;top:18px;width:176px;height:34px;border-radius:4px;background:#d18a73;box-shadow:0 5px 0 rgba(46,28,36,.13);transform-origin:15px 30px;transition:transform 1s cubic-bezier(.18,.7,.2,1)}
-.boxLid:before{content:"";position:absolute;left:75px;top:0;width:27px;height:100%;background:#f1c9a3}
-.bow{position:absolute;z-index:3;top:-11px;left:50%;width:66px;height:36px;transform:translateX(-50%)}
-.bow:before,.bow:after{content:"";position:absolute;top:0;width:29px;height:23px;border:7px solid #f1c9a3}
+.giftButton{width:250px;height:250px;border:0;background:transparent;position:relative;cursor:pointer;z-index:2;touch-action:manipulation;perspective:900px}
+.gift{position:absolute;width:166px;height:150px;left:50%;top:58px;transform:translateX(-50%);transform-style:preserve-3d;transition:transform .75s cubic-bezier(.2,.8,.2,1)}
+.boxBase{position:absolute;left:0;top:43px;width:160px;height:104px;transform-style:preserve-3d;filter:drop-shadow(0 22px 17px rgba(23,15,28,.34))}
+.boxBase:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,#a95f5e 0%,#d58b74 48%,#a95f5e 100%);border:1px solid rgba(255,231,207,.25);transform:translateZ(26px)}
+.boxBase:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#8e5055,#b66d69);transform:rotateY(90deg) translateZ(134px);width:52px;transform-origin:left}
+.boxSide{position:absolute;left:0;top:43px;width:160px;height:104px;background:linear-gradient(110deg,#b56b67,#8d4e55);transform:translateZ(-26px);border:1px solid rgba(255,231,207,.18)}
+.boxBase .ribbon{position:absolute;z-index:2;left:67px;top:0;width:27px;height:104px;background:linear-gradient(90deg,#f7d5ad,#e7b98e,#f7d5ad);transform:translateZ(27px)}
+.boxLid{position:absolute;z-index:4;left:-8px;top:29px;width:176px;height:31px;background:linear-gradient(180deg,#e0a080,#bd706b);border:1px solid rgba(255,231,207,.4);border-radius:3px;transform-origin:12px 26px;transform-style:preserve-3d;box-shadow:0 7px 12px rgba(40,22,34,.18);transition:transform 1s cubic-bezier(.18,.7,.2,1)}
+.boxLid:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#e8b18c,#f4d0a7 48%,#d78c76);transform:translateZ(5px)}
+.boxLid:after{content:"";position:absolute;left:0;right:0;top:0;height:31px;background:#a85e60;transform:rotateX(90deg) translateZ(15px);transform-origin:top}
+.boxLid .lidRibbon{position:absolute;z-index:2;left:75px;top:0;width:27px;height:31px;background:linear-gradient(90deg,#f7d5ad,#e7b98e,#f7d5ad);transform:translateZ(6px)}
+.bow{position:absolute;z-index:6;top:1px;left:50%;width:66px;height:36px;transform:translateX(-50%) translateZ(8px)}
+.bow:before,.bow:after{content:"";position:absolute;top:0;width:29px;height:23px;border:7px solid #f1c9a3;box-shadow:0 2px 5px rgba(54,32,39,.2)}
 .bow:before{left:1px;border-radius:80% 20% 70% 30%;transform:rotate(18deg)}.bow:after{right:1px;border-radius:20% 80% 30% 70%;transform:rotate(-18deg)}
 .bow i{position:absolute;left:27px;top:16px;width:13px;height:13px;border-radius:50%;background:#f1c9a3}
 .tap{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#f3d5b9;margin-top:4px;animation:breathe 2s ease-in-out infinite}
-@keyframes breathe{50%{opacity:.5}}
 .coverFoot{position:absolute;bottom:20px;left:0;right:0;text-align:center;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:rgba(248,238,226,.55)}
 .reveal{display:none;position:relative;z-index:3;background:linear-gradient(180deg,#382b39 0%,#60434b 48%,#9b625f 100%);min-height:100svh;padding:0 0 55px;overflow:hidden}
 .reveal.show{display:block}
 .revealHead{text-align:center;padding:58px 20px 20px;opacity:0;transform:translateY(18px)}
 .revealHead h2{font:500 clamp(45px,9vw,78px)/1.05 var(--serif);letter-spacing:-.04em;margin:13px 0 6px}
 .revealHead h2 em{color:var(--apricot)}.revealHead p{font:italic 15px var(--serif);color:#e6cfc0;margin:0}
+.interlude{max-width:640px;margin:34px auto 0;padding:0 25px;text-align:center;opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
+.interlude .ornament{font-size:20px;color:var(--gold);letter-spacing:.5em}
+.interlude p{font:italic clamp(20px,4vw,27px)/1.45 var(--serif);color:#f3d9c5;margin:12px 0 0}
+.interlude.visible{opacity:1;transform:translateY(0)}
+.memoryLine{margin:24px auto 0;text-align:center;color:#e9c7b2;font-size:9px;letter-spacing:.22em;text-transform:uppercase;opacity:0;transform:translateY(12px);transition:opacity .8s ease,transform .8s ease}
+.memoryLine.visible{opacity:1;transform:translateY(0)}
+
 .gallery{max-width:980px;margin:28px auto 0;padding:0 22px;display:grid;grid-template-columns:1.08fr .92fr;gap:18px;align-items:center}
 .photo{margin:0;padding:9px 9px 11px;background:#f8eee2;box-shadow:0 18px 40px rgba(25,15,27,.28);opacity:0;transform:translateY(35px) rotate(0deg);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.75,.2,1)}
 .photo img{display:block;width:100%;object-fit:cover}
@@ -72,7 +83,7 @@ h1 em{color:var(--apricot);font-weight:500}
 <h1>Happy Birthday,<br><em>Janvi</em></h1>
 <p class="sub">Something special is waiting inside.</p>
 <button class="giftButton" id="giftButton" type="button" aria-label="Open birthday gift">
-<span class="gift"><span class="boxBase"></span><span class="boxLid"></span><span class="bow"><i></i></span></span>
+<span class="gift"><span class="boxBase"><i class="ribbon"></i></span><span class="boxSide"></span><span class="boxLid"><i class="lidRibbon"></i></span><span class="bow"><i></i></span></span>
 </button>
 <div class="tap">Tap the gift to open</div>
 <div class="coverFoot">Made with love ♡</div>
@@ -87,6 +98,8 @@ h1 em{color:var(--apricot);font-weight:500}
 <figure class="photo small" id="photo3"><img src="janvi-03.jpg" alt="Janvi in sunglasses"></figure>
 </div>
 </div>
+<div class="memoryLine" id="memoryLine">Three little snapshots. A thousand lovely memories.</div>
+<div class="interlude" id="interlude2"><div class="ornament">♡</div><p>Here's to new places, unexpected adventures,<br>and reasons to smile every single day.</p></div>
 <div class="wish" id="wish"><div class="hello">Dear Janvi,</div><p>May your year be filled with golden sunsets, happy surprises, endless laughter and moments that make your heart feel full. Keep being your wonderful self. You deserve every bit of happiness coming your way.</p><div class="sign">Wishing you the happiest birthday. ♡</div></div>
 <div class="end" id="end">A little wish, wrapped with love</div>
 <button class="replay" id="replay" type="button">Watch the surprise again</button>
@@ -112,13 +125,16 @@ function openGift(){
  document.querySelector('.gift').style.transform='translateX(-50%) translateY(8px) scale(.94)';
  later(()=>{scene.style.display='none';reveal.classList.add('show');reveal.setAttribute('aria-hidden','false');window.scrollTo(0,0);sparkles();confetti()},1000);
  // Deliberate paced reveal: the complete experience unfolds over ~14 seconds and then remains open.
- later(()=>{document.getElementById('revealHead').style.opacity='1';document.getElementById('revealHead').style.transform='translateY(0)'},1500);
- later(()=>document.getElementById('photo1').classList.add('visible'),3300);
- later(()=>document.getElementById('photo2').classList.add('visible'),5000);
- later(()=>document.getElementById('photo3').classList.add('visible'),6500);
- later(()=>{document.getElementById('wish').style.opacity='1';document.getElementById('wish').style.transform='translateY(0)'},9000);
- later(()=>{document.getElementById('end').style.opacity='1'},12000);
- later(()=>{document.getElementById('replay').style.opacity='1'},14500);
+ later(()=>{document.getElementById('revealHead').style.opacity='1';document.getElementById('revealHead').style.transform='translateY(0)'},900);
+ later(()=>document.getElementById('interlude1').classList.add('visible'),2300);
+ later(()=>document.getElementById('photo1').classList.add('visible'),3900);
+ later(()=>document.getElementById('photo2').classList.add('visible'),5400);
+ later(()=>document.getElementById('photo3').classList.add('visible'),6900);
+ later(()=>document.getElementById('memoryLine').classList.add('visible'),8300);
+ later(()=>document.getElementById('interlude2').classList.add('visible'),9900);
+ later(()=>{document.getElementById('wish').style.opacity='1';document.getElementById('wish').style.transform='translateY(0)'},11600);
+ later(()=>{document.getElementById('end').style.opacity='1'},13700);
+ later(()=>{document.getElementById('replay').style.opacity='1'},15100);
 }
 function reset(){
  timers.forEach(clearTimeout);timers=[];
@@ -126,6 +142,7 @@ function reset(){
  giftButton.disabled=false;document.querySelector('.boxLid').style.transform='';document.querySelector('.gift').style.transform='';
  ['revealHead','wish','end','replay'].forEach(id=>{const e=document.getElementById(id);e.style.opacity='';e.style.transform=''});
  ['photo1','photo2','photo3'].forEach(id=>document.getElementById(id).classList.remove('visible'));
+ ['interlude1','interlude2','memoryLine'].forEach(id=>document.getElementById(id).classList.remove('visible'));
  window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
 }
 giftButton.addEventListener('click',openGift);document.getElementById('replay').addEventListener('click',reset);
