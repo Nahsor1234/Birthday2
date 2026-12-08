@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fbf6ee">
+<meta name="description" content="Janvi ke liye ek chhota sa birthday surprise.">
+<title>Happy Birthday Janvi ✦</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Manrope:wght@400..800&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --cream:#fbf6ee;--ink:#2b2340;--ink-soft:#5d5675;
+  --rose:#f2a5b5;--blush:#fbd9df;--lilac:#d9d2f6;--sage:#dcead6;
+  --berry:#d9456b;--gold:#f5b942;
+  --serif:"Fraunces",Georgia,serif;--sans:"Manrope",system-ui,sans-serif;--hand:"Caveat",cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.locked{overflow:hidden;height:100svh}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--berry);outline-offset:4px;border-radius:8px}
+
+/* soft pastel backdrop + paper grain */
+.bg{position:fixed;inset:0;z-index:-1;background:
+  radial-gradient(60vmax 60vmax at 95% -10%,var(--lilac),transparent 60%),
+  radial-gradient(50vmax 50vmax at -10% 35%,var(--blush),transparent 58%),
+  radial-gradient(50vmax 50vmax at 85% 105%,var(--sage),transparent 58%),var(--cream)}
+.grain{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.07;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---------- COVER ---------- */
+#cover{position:fixed;inset:0;z-index:100;display:grid;place-items:center;overflow:hidden;padding:24px;background:
+  radial-gradient(70vmax 70vmax at 12% 8%,var(--blush),transparent 55%),
+  radial-gradient(70vmax 70vmax at 92% 18%,var(--lilac),transparent 55%),
+  radial-gradient(60vmax 60vmax at 60% 105%,var(--sage),transparent 55%),var(--cream);
+  transition:transform 1.05s cubic-bezier(.75,0,.2,1)}
+#cover[hidden]{display:none}
+#cover.opened{transform:translateY(-102%);pointer-events:none}
+.balloon{position:absolute;bottom:-160px;left:var(--x);width:var(--s,64px);height:calc(var(--s,64px)*1.25);border-radius:50% 50% 48% 48%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.75),transparent 28%),var(--c);opacity:.85;animation:rise var(--d) linear var(--delay) infinite}
+.balloon:after{content:"";position:absolute;left:50%;top:100%;width:1px;height:80px;background:rgba(43,35,64,.22)}
+@keyframes rise{0%{transform:translate(0,0) rotate(-4deg)}50%{transform:translate(18px,-80vh) rotate(4deg)}100%{transform:translate(-8px,-135vh) rotate(-3deg)}}
+.cover-card{position:relative;z-index:2;text-align:center;max-width:560px}
+.ring-wrap{position:relative;width:clamp(210px,54vw,270px);aspect-ratio:1;margin:0 auto 26px}
+.ring-wrap svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 30s linear infinite;overflow:visible}
+.ring-wrap text{font:700 12.5px var(--sans);letter-spacing:.14em;fill:var(--ink)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.portrait{position:absolute;inset:17%;border-radius:50%;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 50px -18px rgba(43,35,64,.5)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 16%}
+.eyebrow{font:800 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--berry)}
+.cover-card h1{font-family:var(--serif);font-weight:600;font-size:clamp(46px,11.5vw,88px);line-height:.95;letter-spacing:-.03em;margin:14px 0 16px}
+.cover-card h1 em{font-style:italic;font-weight:500;color:var(--berry)}
+.cover-card p.sub{font-size:16px;color:var(--ink-soft);max-width:34ch;margin:0 auto 30px}
+.btn{position:relative;display:inline-flex;align-items:center;gap:12px;border:0;background:var(--ink);color:var(--cream);padding:17px 30px;border-radius:999px;font-weight:700;font-size:15px;letter-spacing:.02em;box-shadow:0 16px 30px -12px rgba(43,35,64,.6);transition:transform .3s var(--ease),box-shadow .3s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 22px 34px -14px rgba(43,35,64,.65)}
+.btn:after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--ink);animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.35,1.6);opacity:0}}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:none;border:2px solid var(--ink)}
+.btn.ghost:after{display:none}
+
+/* ---------- TOP BAR ---------- */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(18px,4vw,40px);background:rgba(251,246,238,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.topbar:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--rose),var(--gold),var(--berry));transform-origin:0 50%;transform:scaleX(var(--p,0))}
+.brand{font:italic 600 19px var(--serif);letter-spacing:-.01em}
+.brand b{color:var(--berry);font-style:normal}
+.tag{font:800 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft)}
+
+/* ---------- CHAPTERS ---------- */
+.chapter{max-width:1100px;margin:0 auto;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(28px,6vw,90px);padding:110px clamp(20px,5vw,48px) 60px}
+.chapter.flip .frame{order:2}
+.frame{position:relative;isolation:isolate;justify-self:center;width:min(380px,82vw)}
+.frame:before{content:"";position:absolute;inset:-14px;z-index:-1;border-radius:999px 999px 42px 42px;border:2px dashed rgba(217,69,107,.45);rotate:var(--tilt,-3deg)}
+.arch{aspect-ratio:3/4;border-radius:999px 999px 30px 30px;overflow:hidden;border:7px solid #fff;background:var(--lilac);box-shadow:0 34px 60px -22px rgba(43,35,64,.5)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 40%)}
+.sticker{position:absolute;top:9%;right:-18px;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:var(--ink);font:italic 600 30px var(--serif);box-shadow:0 12px 22px -8px rgba(43,35,64,.45);rotate:12deg}
+.sticker:before{content:"";position:absolute;inset:5px;border-radius:50%;border:1.5px dashed rgba(43,35,64,.45)}
+.flip .sticker{right:auto;left:-18px;rotate:-12deg}
+.kicker{font:800 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--berry);margin-bottom:16px}
+.chapter h2{font-family:var(--serif);font-weight:600;font-size:clamp(40px,6.2vw,66px);line-height:1;letter-spacing:-.03em}
+.chapter h2 em{display:block;font-style:italic;font-weight:500;color:var(--berry)}
+.cap{margin-top:20px;font-size:17px;color:var(--ink-soft);max-width:32ch}
+.hand{margin-top:18px;font:600 28px var(--hand);color:var(--ink);rotate:-3deg;display:inline-block}
+
+/* ---------- MARQUEE ---------- */
+.marquee{overflow:hidden;background:var(--ink);color:var(--cream);rotate:-2deg;margin:30px -30px;padding:16px 0;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:slide 28s linear infinite}
+.marquee span{padding:0 22px;font:italic 500 clamp(22px,4vw,34px) var(--serif)}
+.marquee i{color:var(--gold);font-style:normal}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- WISHES ---------- */
+.wishes{max-width:1100px;margin:0 auto;padding:90px clamp(20px,5vw,48px) 40px;text-align:center}
+.wishes h2{font-family:var(--serif);font-weight:600;font-size:clamp(36px,5.5vw,56px);line-height:1.02;letter-spacing:-.03em;margin-top:12px}
+.wishes h2 em{font-style:italic;font-weight:500;color:var(--berry)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px;text-align:left}
+.card{position:relative;overflow:hidden;border-radius:30px;padding:34px 28px 38px;min-height:230px;box-shadow:0 24px 40px -26px rgba(43,35,64,.5)}
+.card:nth-child(1){background:var(--blush);rotate:-1.5deg}
+.card:nth-child(2){background:var(--lilac);rotate:1deg}
+.card:nth-child(3){background:var(--sage);rotate:-1deg}
+.card .num{position:absolute;right:18px;top:2px;font:italic 600 92px var(--serif);color:rgba(43,35,64,.1)}
+.card h3{position:relative;font:600 30px/1.05 var(--serif);letter-spacing:-.02em;margin-bottom:12px}
+.card p{position:relative;color:var(--ink-soft);font-size:16px}
+
+/* ---------- FINALE ---------- */
+.finale{max-width:720px;margin:0 auto;padding:90px 22px 80px;text-align:center}
+.finale h2{font-family:var(--serif);font-weight:600;font-size:clamp(40px,8vw,72px);line-height:.98;letter-spacing:-.03em;margin:14px 0 10px}
+.finale h2 em{font-style:italic;font-weight:500;color:var(--berry)}
+.finale .lead{color:var(--ink-soft);font-size:17px}
+.cake-btn{display:block;margin:34px auto 0;width:min(320px,74vw);padding:0;border:0;background:none;border-radius:24px}
+.cake-btn svg{display:block;width:100%;height:auto;overflow:visible;transition:transform .4s var(--ease)}
+.cake-btn:hover svg{transform:translateY(-4px) rotate(-1deg)}
+.hint{margin-top:8px;font:600 30px var(--hand);color:var(--berry)}
+.flame{transform-box:fill-box;transform-origin:50% 100%;animation:flick .45s ease-in-out infinite alternate}
+.flame:nth-of-type(2){animation-delay:.12s}.flame:nth-of-type(3){animation-delay:.24s}
+@keyframes flick{from{transform:scale(1,1) rotate(-2deg)}to{transform:scale(.9,1.14) rotate(2deg)}}
+.glow{transition:opacity .5s}
+.done .flame{animation:none;opacity:0;transform:scale(0);transition:opacity .35s,transform .35s}
+.done .glow{opacity:0}
+.done .hint{opacity:0;height:0;margin:0;overflow:hidden}
+.reveal-msg{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows 1s var(--ease),opacity 1s}
+.reveal-msg>div{overflow:hidden}
+.done .reveal-msg{grid-template-rows:1fr;opacity:1}
+.note{margin:34px auto 0;max-width:46ch;font-size:17px;line-height:1.85;color:var(--ink-soft)}
+.sign{margin-top:22px;font:600 38px/1.1 var(--hand);color:var(--ink)}
+.sign span{color:var(--berry)}
+.again{margin-top:34px}
+.foot{padding:30px 22px 50px;text-align:center;font:800 11px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft)}
+#confetti{position:fixed;inset:0;width:100%;height:100%;z-index:200;pointer-events:none}
+
+/* ---------- REVEAL ---------- */
+.js [data-reveal]{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease) var(--d,0s),transform .9s var(--ease) var(--d,0s)}
+.js [data-reveal].in{opacity:1;transform:none}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:800px){
+  .chapter{grid-template-columns:1fr;min-height:auto;gap:38px;padding:96px 24px 44px;text-align:center}
+  .chapter.flip .frame{order:0}
+  .cap{margin-left:auto;margin-right:auto}
+  .cards{grid-template-columns:1fr}
+  .card{min-height:0}
+  .sticker{right:-8px}.flip .sticker{left:-8px}
+  .tag{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .js [data-reveal]{opacity:1;transform:none}
+  .balloon{display:none}
+}
+</style>
+</head>
+<body class="locked">
+<div class="bg" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- COVER -->
+<section id="cover" aria-label="Janvi ke liye birthday surprise">
+  <span class="balloon" style="--x:6%;--c:#f2a5b5;--s:58px;--d:15s;--delay:-3s"></span>
+  <span class="balloon" style="--x:20%;--c:#d9d2f6;--s:74px;--d:19s;--delay:-11s"></span>
+  <span class="balloon" style="--x:78%;--c:#f5b942;--s:62px;--d:17s;--delay:-6s"></span>
+  <span class="balloon" style="--x:90%;--c:#cfe2c6;--s:72px;--d:21s;--delay:-14s"></span>
+  <span class="balloon" style="--x:48%;--c:#fbd9df;--s:50px;--d:23s;--delay:-18s"></span>
+  <div class="cover-card">
+    <div class="ring-wrap">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="ringPath" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+        <text><textPath href="#ringPath" textLength="496" lengthAdjust="spacing">HAPPY BIRTHDAY ✦ JANVI ✦ HAPPY BIRTHDAY ✦ JANVI ✦</textPath></text>
+      </svg>
+      <div class="portrait"><img src="janvi-01.jpg" alt="Janvi"></div>
+    </div>
+    <p class="eyebrow">Ek chhota sa surprise</p>
+    <h1>Happy Birthday, <em>Janvi</em></h1>
+    <p class="sub">Kuch pyaari yaadein aur dher saara pyaar, sirf tumhare liye.</p>
+    <button class="btn" id="openBtn" type="button">Surprise kholo <span aria-hidden="true">✦</span></button>
+  </div>
+</section>
+
+<!-- STORY -->
+<header class="topbar" id="topbar">
+  <div class="brand">Janvi <b>✦</b> Birthday</div>
+  <div class="tag">Sirf tumhare liye</div>
+</header>
+
+<main id="main" inert>
+  <section class="chapter">
+    <figure class="frame" data-reveal style="--tilt:-3deg;--pos:50% 22%">
+      <div class="arch"><img src="janvi-01.jpg" alt="Janvi in her embroidered outfit by the water" decoding="async"></div>
+      <span class="sticker" aria-hidden="true">01</span>
+    </figure>
+    <div>
+      <p class="kicker" data-reveal style="--d:.1s">Yaad 1 · Tumhari chamak</p>
+      <h2 data-reveal style="--d:.2s">Tumhari smile <em>sabse khaas.</em></h2>
+      <p class="cap" data-reveal style="--d:.3s">Kuch log apni khushi se mahaul roshan kar dete hain. Tum unmein se ek ho.</p>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Happy Birthday Janvi <i>✦</i></span><span>Khush raho <i>✦</i></span><span>Muskurati raho <i>✦</i></span><span>Bindass raho <i>✦</i></span>
+      <span>Happy Birthday Janvi <i>✦</i></span><span>Khush raho <i>✦</i></span><span>Muskurati raho <i>✦</i></span><span>Bindass raho <i>✦</i></span>
+    </div>
+  </div>
+
+  <section class="chapter flip">
+    <figure class="frame" data-reveal style="--tilt:3deg;--pos:50% 46%">
+      <div class="arch"><img src="janvi-02.jpg" alt="Janvi smiling, holding her sunglasses" loading="lazy" decoding="async"></div>
+      <span class="sticker" aria-hidden="true">02</span>
+    </figure>
+    <div>
+      <p class="kicker" data-reveal style="--d:.1s">Yaad 2 · Woh pal</p>
+      <h2 data-reveal style="--d:.2s">Yeh smile <em>hamesha rahe.</em></h2>
+      <p class="cap" data-reveal style="--d:.3s">Aise hi haste rehna. Aur bhi bahut saare pal banana jo hamesha yaad rahein.</p>
+    </div>
+  </section>
+
+  <section class="chapter">
+    <figure class="frame" data-reveal style="--tilt:-3deg;--pos:42% 44%">
+      <div class="arch"><img src="janvi-03.jpg" alt="Janvi wearing sunglasses" loading="lazy" decoding="async"></div>
+      <span class="sticker" aria-hidden="true">03</span>
+    </figure>
+    <div>
+      <p class="kicker" data-reveal style="--d:.1s">Yaad 3 · Tumhara andaaz</p>
+      <h2 data-reveal style="--d:.2s">Thodi si bindass. <em>Bilkul apni.</em></h2>
+      <p class="cap" data-reveal style="--d:.3s">Apna confidence, apni masti aur apna alag andaaz kabhi mat khona.</p>
+    </div>
+  </section>
+
+  <section class="wishes">
+    <p class="eyebrow" data-reveal>Meri taraf se</p>
+    <h2 data-reveal style="--d:.1s">Teen chhoti si <em>wishes.</em></h2>
+    <div class="cards">
+      <article class="card" data-reveal style="--d:.1s"><span class="num" aria-hidden="true">1</span><h3>Khushi</h3><p>Tumhari muskaan kabhi kam na ho, aur har din kuch naya haske jeene ki wajah mile.</p></article>
+      <article class="card" data-reveal style="--d:.2s"><span class="num" aria-hidden="true">2</span><h3>Himmat</h3><p>Jo bhi sapne dekho, unhe poora karne ki himmat aur taakat hamesha tumhare saath rahe.</p></article>
+      <article class="card" data-reveal style="--d:.3s"><span class="num" aria-hidden="true">3</span><h3>Masti</h3><p>Dher saari masti, achhe log aur aise pal jo saalon baad bhi yaad aate rahein.</p></article>
+    </div>
+  </section>
+
+  <section class="finale" id="finale">
+    <p class="eyebrow" data-reveal>Ek aakhri cheez</p>
+    <h2 data-reveal style="--d:.1s">Make a <em>wish.</em></h2>
+    <p class="lead" data-reveal style="--d:.2s">Aankhein band karo, ek wish maango, phir candles bujha do.</p>
+    <div data-reveal style="--d:.3s">
+      <button class="cake-btn" id="cake" type="button" aria-label="Candles bujhao">
+        <svg viewBox="0 0 240 230" aria-hidden="true">
+          <defs><radialGradient id="glowG"><stop offset="0" stop-color="#ffd66b" stop-opacity=".8"/><stop offset="1" stop-color="#ffd66b" stop-opacity="0"/></radialGradient></defs>
+          <ellipse cx="120" cy="214" rx="104" ry="11" fill="#2b2340" opacity=".13"/>
+          <ellipse cx="120" cy="205" rx="102" ry="12" fill="#e4def7"/>
+          <rect x="28" y="140" width="184" height="66" rx="16" fill="#f2a5b5"/>
+          <rect x="28" y="140" width="184" height="15" rx="14" fill="#fff6e8"/>
+          <g fill="#fff6e8"><circle cx="48" cy="157" r="8"/><circle cx="78" cy="160" r="9"/><circle cx="110" cy="157" r="8"/><circle cx="142" cy="161" r="9"/><circle cx="174" cy="157" r="8"/><circle cx="196" cy="156" r="7"/></g>
+          <g><rect x="46" y="180" width="9" height="4" rx="2" fill="#f5b942" rotate="20"/><rect x="82" y="188" width="9" height="4" rx="2" fill="#fff6e8"/><rect x="118" y="178" width="9" height="4" rx="2" fill="#d9d2f6"/><rect x="152" y="188" width="9" height="4" rx="2" fill="#f5b942"/><rect x="184" y="180" width="9" height="4" rx="2" fill="#fff6e8"/><rect x="64" y="196" width="9" height="4" rx="2" fill="#d9d2f6"/><rect x="136" y="196" width="9" height="4" rx="2" fill="#fff6e8"/></g>
+          <rect x="58" y="98" width="124" height="46" rx="14" fill="#c9bff0"/>
+          <rect x="58" y="98" width="124" height="13" rx="12" fill="#fff6e8"/>
+          <g fill="#fff6e8"><circle cx="76" cy="113" r="7"/><circle cx="104" cy="115" r="8"/><circle cx="134" cy="113" r="7"/><circle cx="162" cy="115" r="8"/></g>
+          <g>
+            <rect x="88" y="58" width="8" height="42" rx="3" fill="#f5b942"/><rect x="112" y="58" width="8" height="42" rx="3" fill="#fff6e8"/><rect x="136" y="58" width="8" height="42" rx="3" fill="#d9456b"/>
+            <g stroke="#2b2340" stroke-width="1.5" stroke-linecap="round"><path d="M92 58v-5M116 58v-5M140 58v-5"/></g>
+          </g>
+          <g class="glow"><circle cx="92" cy="40" r="22" fill="url(#glowG)"/><circle cx="116" cy="40" r="22" fill="url(#glowG)"/><circle cx="140" cy="40" r="22" fill="url(#glowG)"/></g>
+          <g transform="translate(92,48)"><g class="flame"><path d="M0-18C7-9 9-2 0 6C-9-2-7-9 0-18Z" fill="#ffab2e"/><path d="M0-8C3-4 4-1 0 3C-4-1-3-4 0-8Z" fill="#fff3a0"/></g></g>
+          <g transform="translate(116,48)"><g class="flame"><path d="M0-18C7-9 9-2 0 6C-9-2-7-9 0-18Z" fill="#ffab2e"/><path d="M0-8C3-4 4-1 0 3C-4-1-3-4 0-8Z" fill="#fff3a0"/></g></g>
+          <g transform="translate(140,48)"><g class="flame"><path d="M0-18C7-9 9-2 0 6C-9-2-7-9 0-18Z" fill="#ffab2e"/><path d="M0-8C3-4 4-1 0 3C-4-1-3-4 0-8Z" fill="#fff3a0"/></g></g>
+        </svg>
+      </button>
+      <p class="hint" aria-hidden="true">candles pe tap karo ↑</p>
+    </div>
+
+    <div class="reveal-msg" id="message" aria-live="polite">
+      <div>
+        <p class="eyebrow" style="margin-top:38px">Dil se ek wish...</p>
+        <h2>Dher saari <em>khushiyaan.</em> Bas tum jaisi.</h2>
+        <p class="note">Aane wala saal tumhare liye naye experiences, dher saari masti, achhe log aur muskurane ke hazaar bahaane laaye. Hamesha aisi hi rehna: khush, confident aur bindass.</p>
+        <p class="sign">Janvi, janamdin ki bahut bahut badhai. <span>♡</span></p>
+        <button class="btn ghost again" id="replay" type="button">Phir se dekho <span aria-hidden="true">↺</span></button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">Sirf Janvi ke liye ✦</footer>
+</main>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const cover = $('cover'), main = $('main'), topbar = $('topbar');
+  const finale = $('finale'), cake = $('cake'), openBtn = $('openBtn'), replay = $('replay');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let opened = false;
+
+  /* ---------- confetti ---------- */
+  const cv = $('confetti'), ctx = cv.getContext('2d');
+  const colors = ['#f2a5b5', '#d9456b', '#f5b942', '#d9d2f6', '#bcd8b4', '#ffffff', '#2b2340'];
+  let parts = [], raf = 0;
+  function fit() {
+    const d = window.devicePixelRatio || 1;
+    cv.width = innerWidth * d; cv.height = innerHeight * d;
+    ctx.setTransform(d, 0, 0, d, 0, 0);
+  }
+  addEventListener('resize', fit); fit();
+
+  function burst(x, y, { count = 110, angle = -Math.PI / 2, spread = Math.PI * 2, power = 15 } = {}) {
+    if (reduce) return;
+    for (let i = 0; i < count; i++) {
+      const a = angle + (Math.random() - .5) * spread;
+      const v = power * (.35 + Math.random() * .65);
+      parts.push({
+        x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v,
+        w: 6 + Math.random() * 7, h: 4 + Math.random() * 6,
+        r: Math.random() * 6.28, vr: (Math.random() - .5) * .45,
+        c: colors[(Math.random() * colors.length) | 0],
+        round: Math.random() < .3, life: 140 + Math.random() * 80
+      });
+    }
+    if (!raf) raf = requestAnimationFrame(tick);
+  }
+  function tick() {
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    parts = parts.filter((p) => p.life > 0 && p.y < innerHeight + 30);
+    for (const p of parts) {
+      p.vy += .34; p.vx *= .985; p.vy *= .985;
+      p.x += p.vx; p.y += p.vy; p.r += p.vr; p.life--;
+      ctx.save();
+      ctx.translate(p.x, p.y); ctx.rotate(p.r);
+      ctx.globalAlpha = Math.min(1, p.life / 40);
+      ctx.fillStyle = p.c;
+      if (p.round) { ctx.beginPath(); ctx.arc(0, 0, p.w / 2.4, 0, 6.28); ctx.fill(); }
+      else ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+      ctx.restore();
+    }
+    raf = parts.length ? requestAnimationFrame(tick) : 0;
+    if (!raf) ctx.clearRect(0, 0, innerWidth, innerHeight);
+  }
+
+  /* ---------- cover -> story ---------- */
+  function openCover() {
+    if (opened) return;
+    opened = true;
+    const w = innerWidth, h = innerHeight;
+    burst(w * .5, h * .55, { count: 120, power: 17 });
+    burst(0, h, { count: 70, angle: -Math.PI / 3, spread: .9, power: 24 });
+    burst(w, h, { count: 70, angle: -Math.PI * 2 / 3, spread: .9, power: 24 });
+    cover.classList.add('opened');
+    document.body.classList.remove('locked');
+    main.removeAttribute('inert');
+    setTimeout(() => { cover.hidden = true; scrollTo({ top: 0, behavior: 'instant' }); }, reduce ? 20 : 1150);
+  }
+  openBtn.addEventListener('click', openCover);
+
+  /* ---------- scroll reveal + progress ---------- */
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: .18, rootMargin: '0px 0px -6% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
+
+  function progress() {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    topbar.style.setProperty('--p', max > 0 ? Math.min(1, scrollY / max) : 0);
+  }
+  addEventListener('scroll', progress, { passive: true }); progress();
+
+  /* ---------- make a wish ---------- */
+  cake.addEventListener('click', () => {
+    if (finale.classList.contains('done')) return;
+    finale.classList.add('done');
+    cake.setAttribute('aria-label', 'Candles bujh gayi');
+    const r = cake.getBoundingClientRect();
+    burst(r.left + r.width / 2, r.top + r.height * .3, { count: 130, power: 17 });
+    setTimeout(() => {
+      burst(0, innerHeight * .8, { count: 70, angle: -Math.PI / 4, spread: .8, power: 24 });
+      burst(innerWidth, innerHeight * .8, { count: 70, angle: -Math.PI * 3 / 4, spread: .8, power: 24 });
+    }, 350);
+    setTimeout(() => $('message').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' }), 700);
+  });
+
+  /* ---------- replay ---------- */
+  replay.addEventListener('click', () => {
+    opened = false;
+    finale.classList.remove('done');
+    cake.setAttribute('aria-label', 'Candles bujhao');
+    document.body.classList.add('locked');
+    main.setAttribute('inert', '');
+    scrollTo({ top: 0, behavior: 'instant' });
+    cover.hidden = false;
+    void cover.offsetWidth;
+    cover.classList.remove('opened');
+  });
+})();
+</script>
+</body>
+</html>
